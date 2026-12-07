@@ -1,0 +1,248 @@
+{
+    "activeFile": "mapa5.tmx",
+    "automapping.whileDrawing": true,
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "Todos los archivos (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 2
+        },
+        "#Mapa1": {
+            "scaleInDock": 1
+        },
+        "#TX Props": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "#demonstration": {
+            "scaleInEditor": 5.5
+        },
+        "#mainlevbuild": {
+            "scaleInDock": 1
+        },
+        "0x72_16x16DungeonTileset.v5.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        },
+        "Amalgam 1 Gif.tsx": {
+            "scaleInDock": 4,
+            "scaleInEditor": 3
+        },
+        "Atlas.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Background_0.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/ACER/AppData/Local/Temp/8886e45d-11c8-4ff3-bdab-7a5185c590f7_tiled_nivel.zip.0f7/tiled_nivel/Mapa1.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/ACER/AppData/Local/Temp/8886e45d-11c8-4ff3-bdab-7a5185c590f7_tiled_nivel.zip.0f7/tiled_nivel/nivel_flotante.tmx": {
+            "scale": 1.0430208333333333,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 479.856186956956,
+                "y": 319.7443323679217
+            }
+        },
+        "Dungeon.tsx": {
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1
+        },
+        "Dungeon_Tileset.tsx": {
+            "scaleInDock": 1
+        },
+        "El cielo vacío_ nivel nocturno pixelado.tsx": {
+            "scaleInDock": 1
+        },
+        "Mapa.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 3,
+            "scaleInEditor": 3
+        },
+        "Mapa1.tmx": {
+            "expandedObjectLayers": [
+                14,
+                15
+            ],
+            "scale": 1,
+            "selectedLayer": 19,
+            "viewCenter": {
+                "x": 468,
+                "y": 292.5
+            }
+        },
+        "Mapa2.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 479,
+                "y": 368.5
+            }
+        },
+        "Mapa2.tmx#Dungeon": {
+            "scaleInDock": 1
+        },
+        "Mapa2.tmx#Mapa1": {
+            "scaleInDock": 1
+        },
+        "Mapa2.tmx#TX Props": {
+            "scaleInDock": 1
+        },
+        "Mapa2.tmx#decorative": {
+            "scaleInDock": 1
+        },
+        "Mapa2.tmx#mainlevbuild": {
+            "scaleInDock": 1
+        },
+        "MapaC.tmx": {
+            "scale": 1,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 295,
+                "y": 173.5
+            }
+        },
+        "MapaC_pytmx_fix.tmx": {
+            "scale": 1,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 480,
+                "y": 320.5
+            }
+        },
+        "TX Props.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "TX Struct.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tesoro de plataformas pixel art nocturnas.tsx": {
+            "scaleInDock": 0.75
+        },
+        "Tileset.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 3
+        },
+        "decorative.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 3
+        },
+        "demonstration.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 3
+        },
+        "el mero mero copia.tmx": {
+            "scale": 1,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 295,
+                "y": 173.5
+            }
+        },
+        "mainlevbuild.tsx": {
+            "scaleInDock": 1.5,
+            "scaleInEditor": 3
+        },
+        "mapa1.1.tmx": {
+            "scale": 1,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 480.5,
+                "y": 319.5
+            }
+        },
+        "mapa1.1.tmx#0x72_16x16DungeonTileset.v5": {
+            "scaleInDock": 4
+        },
+        "mapa1.1.tmx#TX Props": {
+            "scaleInDock": 2
+        },
+        "mapa1.1.tmx#mainlevbuild": {
+            "scaleInDock": 2
+        },
+        "mapa3.tmx": {
+            "scale": 1,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 480,
+                "y": 319.5
+            }
+        },
+        "mapa5.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 480,
+                "y": 319.5
+            }
+        },
+        "mapaD.tmx": {
+            "scale": 1,
+            "selectedLayer": 9,
+            "viewCenter": {
+                "x": 480,
+                "y": 320.5
+            }
+        },
+        "otromapa.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 3
+        },
+        "sin nombre.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 501,
+                "y": 274.5
+            }
+        },
+        "sin nombre.tmx#mainlevbuild": {
+            "scaleInDock": 1
+        }
+    },
+    "last.exportedFilePath": "C:/Users/ACER/Desktop/Gio/assets/tiles",
+    "last.externalTilesetPath": "C:/Users/ACER/Desktop/Gio/assets/tiles",
+    "last.imagePath": "C:/Users/ACER/Desktop/Gio/assets/tiles",
+    "map.lastUsedExportFilter": "Todos los archivos (*)",
+    "map.lastUsedFormat": "tmx",
+    "openFiles": [
+        "mapa1.1.tmx",
+        "Mapa2.tmx",
+        "Mapa1.tmx",
+        "MapaC.tmx",
+        "mapaD.tmx",
+        "mapa3.tmx",
+        "el mero mero copia.tmx",
+        "MapaC_pytmx_fix.tmx",
+        "mapa5.tmx",
+        "sin nombre.tmx"
+    ],
+    "project": "mapa.tiled-project",
+    "recentFiles": [
+        "mapa1.1.tmx",
+        "Mapa2.tmx",
+        "Mapa1.tmx",
+        "MapaC.tmx",
+        "mapaD.tmx",
+        "mapa3.tmx",
+        "el mero mero copia.tmx",
+        "MapaC_pytmx_fix.tmx",
+        "mapa5.tmx",
+        "sin nombre.tmx",
+        "Background_0.tsx",
+        "C:/Users/ACER/AppData/Local/Temp/8886e45d-11c8-4ff3-bdab-7a5185c590f7_tiled_nivel.zip.0f7/tiled_nivel/Mapa1.tsx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.lastUsedFilter": "Archivos de conjuntos de patrones Tiled (*.tsx *.xml)",
+    "tileset.lastUsedFormat": "tsx"
+}

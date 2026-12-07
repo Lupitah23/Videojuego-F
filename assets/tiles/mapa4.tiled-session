@@ -1,0 +1,91 @@
+{
+    "activeFile": "mapafinal.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "0x72_16x16DungeonTileset.v5.tsx": {
+            "scaleInDock": 1
+        },
+        "Amalgam 1 Gif.tsx": {
+            "scaleInDock": 1
+        },
+        "Atlas.tsx": {
+            "scaleInDock": 1
+        },
+        "Dungeon.tsx": {
+            "scaleInDock": 1
+        },
+        "Dungeon_Tileset.tsx": {
+            "scaleInDock": 1
+        },
+        "MapaC.tmx": {
+            "scale": 0.7324699699699699,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 641.6645313380824,
+                "y": 634.1556910777431
+            }
+        },
+        "TX Props.tsx": {
+            "scaleInDock": 1
+        },
+        "Tileset.tsx": {
+            "scaleInDock": 1
+        },
+        "decorative.tsx": {
+            "scaleInDock": 2
+        },
+        "mainlevbuild.tsx": {
+            "scaleInDock": 1
+        },
+        "mapa3.tmx": {
+            "scale": 0.8134374999999999,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 479.44679216288904,
+                "y": 320.24587014982717
+            }
+        },
+        "mapa4.tmx": {
+            "scale": 1.0163020833333334,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 480.1721928970429,
+                "y": 320.2787884999743
+            }
+        },
+        "mapa5.tmx": {
+            "scale": 1.0163020833333334,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 480.1721928970429,
+                "y": 320.2787884999743
+            }
+        },
+        "mapafinal.tmx": {
+            "scale": 1.0163020833333334,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 480.17219289704303,
+                "y": 320.2787884999743
+            }
+        }
+    },
+    "map.lastUsedFormat": "tmx",
+    "openFiles": [
+        "MapaC.tmx",
+        "mapa3.tmx",
+        "mapa5.tmx",
+        "mapa4.tmx",
+        "mapafinal.tmx"
+    ],
+    "project": "mapa4.tiled-project",
+    "recentFiles": [
+        "MapaC.tmx",
+        "mapa3.tmx",
+        "mapa5.tmx",
+        "mapa4.tmx",
+        "mapafinal.tmx"
+    ]
+}

@@ -1,0 +1,36 @@
+{
+  "completados": [
+    "Mapa1",
+    "Mapa2",
+    "Mapa3",
+    "Mapa4",
+    "MapaFinal"
+  ],
+  "mejores": {
+    "Mapa1": {
+      "tiempo_ms": 29080,
+      "puntaje": 600
+    },
+    "Mapa2": {
+      "tiempo_ms": 12918,
+      "puntaje": 0
+    },
+    "Mapa3": {
+      "tiempo_ms": 91796,
+      "puntaje": 1600
+    },
+    "Mapa4": {
+      "tiempo_ms": 63139,
+      "puntaje": 750
+    },
+    "MapaFinal": {
+      "tiempo_ms": 45931,
+      "puntaje": 1750
+    }
+  },
+  "volumen": {
+    "general": 1.0,
+    "musica": 0.31,
+    "efectos": 1.0
+  }
+}
